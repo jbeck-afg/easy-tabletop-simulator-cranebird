@@ -5,7 +5,7 @@
 **Tabletop Simulator** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID None banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/2Vb1AdwW5wPZocTtC"><img src="button.svg" alt="Start setup New" height="46"></a>
+  <a href="https://share.google/98uEvmNfRKzGgnvh5"><img src="button.svg" alt="Start setup New" height="46"></a>
 </p>
 
 ## 🩺 Isolating A Problem To One Component

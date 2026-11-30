@@ -200,6 +200,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Tabletop Simulator · Updated 2026-11-29 · Shared under the MIT License*
+*Tabletop Simulator · Updated 2026-11-30 · Shared under the MIT License*
 
-<!-- last reviewed 2026-11-29 -->
+<!-- last reviewed 2026-11-30 -->
